@@ -15,8 +15,8 @@ Use it for media monitoring, news aggregation, sentiment analysis, market intell
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [The Hacker News Article API](#the-hacker-news-article-api) | `/v2/thehackernews/article` | 1 | Read one The Hacker News story |
-| [The Hacker News Search API](#the-hacker-news-search-api) | `/v2/thehackernews/search` | 1 | List The Hacker News stories from the front page or a keyword. |
+| [The Hacker News Article API](#the-hacker-news-article-api) | `/v2/thehackernews/article` | 100 | Read one The Hacker News story |
+| [The Hacker News Search API](#the-hacker-news-search-api) | `/v2/thehackernews/search` | 100 | List The Hacker News stories from the front page or a keyword. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one The Hacker News story: headline, byline, timestamps, and paragraphs.
 
-`GET | POST https://api.piloterr.com/v2/thehackernews/article` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/thehackernews/article` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -143,7 +143,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 List The Hacker News stories from the front page or a keyword.
 
-`GET | POST https://api.piloterr.com/v2/thehackernews/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/thehackernews/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -294,7 +294,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/thehackernews/article` **1**, `/v2/thehackernews/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/thehackernews/article` **100**, `/v2/thehackernews/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the The Hacker News API return?
 
