@@ -14,7 +14,7 @@ public class ArticleExample {
     }
 
     public static void main(String[] args) throws Exception {
-        String query = "query=" + enc("https://thehackernews.com/2026/12/patchwork-hackers-target-123.html");
+        String query = "query=" + enc("https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html");
 
         HttpRequest request = HttpRequest.newBuilder()
             .uri(URI.create("https://api.piloterr.com/v2/thehackernews/article?" + query))

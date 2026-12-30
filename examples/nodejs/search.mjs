@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node search.mjs
 
 const params = new URLSearchParams({
-  "query": "https://thehackernews.com",
+  "query": "https://thehackernews.com/search/label/Vulnerability",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/thehackernews/search?${params}`, {

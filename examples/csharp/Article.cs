@@ -10,7 +10,7 @@ using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(120) };
 http.DefaultRequestHeaders.Add("x-api-key", apiKey);
 
 var query =
-    "query=" + Uri.EscapeDataString("https://thehackernews.com/2026/12/patchwork-hackers-target-123.html");
+    "query=" + Uri.EscapeDataString("https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html");
 
 var response = await http.GetAsync("https://api.piloterr.com/v2/thehackernews/article?" + query);
 var body = await response.Content.ReadAsStringAsync();

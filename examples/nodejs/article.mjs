@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node article.mjs
 
 const params = new URLSearchParams({
-  "query": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+  "query": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/thehackernews/article?${params}`, {

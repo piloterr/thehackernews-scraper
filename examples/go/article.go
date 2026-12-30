@@ -15,7 +15,7 @@ import (
 
 func main() {
 	params := url.Values{}
-	params.Set("query", "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html")
+	params.Set("query", "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html")
 
 	req, _ := http.NewRequest("GET", "https://api.piloterr.com/v2/thehackernews/article?"+params.Encode(), nil)
 	req.Header.Set("x-api-key", os.Getenv("PILOTERR_API_KEY"))

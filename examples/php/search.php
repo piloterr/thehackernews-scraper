@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php search.php
 
 $params = http_build_query([
-    'query' => 'https://thehackernews.com',
+    'query' => 'https://thehackernews.com/search/label/Vulnerability',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/thehackernews/search?' . $params);
